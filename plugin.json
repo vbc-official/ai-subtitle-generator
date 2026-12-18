@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-subtitle-generator",
-  "homepage": "https://github.com/vbc-official/ai-subtitle-generator",
+  "homepage": "https://github.com/vbc-official",
   "description": "Format accurate SRT/VTT subtitles following CPS reading-speed, line-break, and safe-zone rules. Tạo phụ đề SRT và VTT chuẩn tốc độ đọc, ngắt dòng tự nhiên và vùng hiển thị an toàn. Target: Video Editors, Creators / Dựng phim, Nhà sáng tạo.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
