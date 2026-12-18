@@ -1,7 +1,7 @@
 ---
 name: ai-subtitle-generator
 description: >-
-  Use when applying AI Subtitle Generator: Format accurate SRT/VTT subtitles following CPS reading-speed, line-break, and safe-zone rules. Tạo phụ đề SRT và VTT chuẩn tốc độ đọc, ngắt dòng tự nhiên và vùng hiển thị an toàn.
+  Use when you need to format accurate SRT/VTT subtitles following CPS reading-speed, line-break, and safe-zone rules | Kích hoạt khi cần tạo phụ đề SRT và VTT chuẩn tốc độ đọc, ngắt dòng tự nhiên và vùng hiển thị an toàn.
 ---
 
 # AI Subtitle Generator
